@@ -28,3 +28,17 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+
+# Java compiled files
+*.class
+
+# Build folders
+target/
+build/
+out/
+production/
+
+# IntelliJ files
+.idea/
+*.iml
